@@ -1,0 +1,6 @@
+{
+  "name": "FontMaker",
+  "description": "Convierte tu escritura a mano en una fuente tipográfica OTF personalizada. Descarga la plantilla de glifos, sube tus hojas escaneadas y genera el archivo OTF directamente en tu navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
